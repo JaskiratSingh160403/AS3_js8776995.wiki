@@ -20,3 +20,5 @@ As a captain, Kohli has also had success.
 In 2017, he was named the team's captain across all formats of cricket, and since then, he has guided India to a number of significant triumphs.
 India won their first-ever Test series in Australia in 2019 when he served as captain.
 
+Reference:
+https://en.wikipedia.org/wiki/Virat_Kohli
